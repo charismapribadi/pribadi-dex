@@ -1,0 +1,25 @@
+# Build output
+/build/
+/dist/
+/target/
+*.o
+*.so
+*.class
+
+# Local files
+.env
+.env.*
+*.log
+*.bak
+*.bak-*
+.DS_Store
+
+# Personal editor and agent settings
+.idea/
+.vscode/
+.claude/settings.local.json
+
+# Others
+docs/*
+AGENTS.md
+CLAUDE.md
