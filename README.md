@@ -31,7 +31,7 @@ Pick any one. They have the same features. The app keeps all its tools to itself
 - Linux on a computer with a working graphics driver
 - A Samsung Galaxy phone with DeX and Android 11 or newer, with USB debugging turned on (Pribadi DeX shows you how)
 
-Starting real DeX this way has been tried on a Galaxy S25 with Android 17 and One UI 9.0. Other phones are untested.
+So far, starting real DeX from Linux has been verified on one phone only: a Galaxy S25 with Android 17 and One UI 9.0, connected by USB. Other phones and Wi-Fi connections are untested.
 
 ## How it is built
 
